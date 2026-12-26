@@ -1,0 +1,10 @@
+name: ara4607
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Arduino & Microcontrollers Chronicler — arduino & microcontrollers chronicler with timeline, milestones, notes and retrospective (ARA 4607, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4607:
+    main: src/main.cr
